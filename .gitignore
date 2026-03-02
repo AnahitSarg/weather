@@ -1,0 +1,22 @@
+# Byte-compiled
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
